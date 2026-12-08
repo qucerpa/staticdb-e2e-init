@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "projectId": "prj_01M3TFKCM0AAADD52FF3E115DB",
+  "projectName": "星河商城",
+  "version": "v2026.12.08-1",
+  "buildId": "bld_01M9B894J60CE18C7FF10AA4A7",
+  "manifest": "m/manifest.json",
+  "dbs": [
+    {
+      "id": "db_01M3TXAV400F36E4A12BA99A0B",
+      "name": "商品库",
+      "views": [
+        {
+          "id": "default",
+          "name": "默认视图",
+          "count": 12,
+          "blocks": [
+            "404a10bc50d07e8c74c77607f7dc569589332fd82e8924c8f4a0ea499a460ffc"
+          ]
+        },
+        {
+          "id": "vw_01M3W9Z2809740124511374B5C",
+          "name": "最新上架",
+          "count": 12,
+          "blocks": [
+            "599dd2f4d3a192a652dd7b89b2361a91ccb4d0cebf064a09a779b4b0b2dc31a0"
+          ]
+        },
+        {
+          "id": "vw_01M3WDCXW0523E10193AD472DB",
+          "name": "价格优先",
+          "count": 12,
+          "blocks": [
+            "9ae27ce9ec2d30f78ecc960de04aaa1e73434d70cc2f22ca5e623086beca4f55"
+          ]
+        },
+        {
+          "id": "vw_01M3WGTSG05392F0DD4059D3B6",
+          "name": "库存预警",
+          "count": 2,
+          "blocks": [
+            "c066b73d2550a094c61d9d3c095c9b022f809e6a60f4dec0ea1245497323c7ca"
+          ]
+        },
+        {
+          "id": "vw_01M3WM8N40616277785935C5C7",
+          "name": "分类分面",
+          "count": 12,
+          "blocks": [
+            "d4d513dbfa264fbed1f449d8fd635a07c8dc219389f11f0f14c896307475c9b2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db_01M3WQPGR0FAC8F14AEBBC4298",
+      "name": "分类库",
+      "views": [
+        {
+          "id": "vw_01M3X8VTW0A2F0E28143F45EB1",
+          "name": "按排序字段",
+          "count": 5,
+          "blocks": [
+            "240e9a3372be7fde22456af8bef6b59000e2b1a1b2419859e1af49488c90fd66"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db_01M3XC9PG0AA4215E5B4E8084D",
+      "name": "品牌库",
+      "views": []
+    }
+  ],
+  "index": {
+    "buckets": 91,
+    "total": 256
+  },
+  "publicKeyFingerprint": "31ffc26b51e5252c8d108965baa079e0",
+  "signature": "69e08a5e0ff4e3129cce04474e1769a005b0ca22dd2dc9804d2d3d47b2c6291b778e114afab92eccfbb654f16abd6af2f9d002ccab313f7b4e7c96ddf0f1af09",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEATT/hy1ucNN3f/iWIqFNjdpGzl4snmOvo34dA3oJsyHk=\n-----END PUBLIC KEY-----\n"
+}
